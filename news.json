@@ -1,253 +1,245 @@
 {
- "updated": "2026-12-07T23:31:09.754Z",
+ "updated": "2026-12-08T09:31:48.859Z",
  "sources": {
   "Hacker News": [
    {
     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
     "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-    "score": 290,
+    "score": 614,
     "date": "2026-12-07T21:06:26.000Z",
-    "note": "52 yorum",
+    "note": "142 yorum",
     "discuss": "https://news.ycombinator.com/item?id=50800677"
    },
    {
-    "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-    "score": 95,
-    "date": "2026-12-07T21:20:41.000Z",
-    "note": "16 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50800830"
+    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "score": 250,
+    "date": "2026-12-08T01:43:08.000Z",
+    "note": "128 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50803268"
    },
    {
-    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-    "url": "https://cohere.com/blog/transcribe-2",
-    "score": 186,
-    "date": "2026-12-07T19:49:54.000Z",
-    "note": "66 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50799662"
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "url": "https://mrbruh.com/zoom/",
+    "score": 198,
+    "date": "2026-12-08T01:32:55.000Z",
+    "note": "28 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50803168"
+   },
+   {
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "url": "https://zhoujingyu.com/nedo/",
+    "score": 114,
+    "date": "2026-12-08T02:03:23.000Z",
+    "note": "12 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50803387"
+   },
+   {
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "score": 271,
+    "date": "2026-12-07T21:20:41.000Z",
+    "note": "84 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50800830"
    },
    {
     "title": "They are vibecoding in the field",
     "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-    "score": 383,
+    "score": 558,
     "date": "2026-12-07T17:00:54.000Z",
-    "note": "243 yorum",
+    "note": "308 yorum",
     "discuss": "https://news.ycombinator.com/item?id=50797510"
    },
    {
-    "title": "Small acts of kindness matter more than you think (2023)",
-    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-    "score": 242,
-    "date": "2026-12-07T16:44:34.000Z",
-    "note": "155 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50797321"
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "score": 256,
+    "date": "2026-12-07T23:34:06.000Z",
+    "note": "156 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50802204"
    },
    {
-    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-    "score": 71,
-    "date": "2026-12-06T00:55:53.000Z",
-    "note": "29 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50779738"
-   },
-   {
-    "title": "Critical Vulnerability Chain in TeamViewer Clients",
-    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-    "score": 512,
-    "date": "2026-12-07T11:35:17.000Z",
-    "note": "138 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50793983"
-   },
-   {
-    "title": "Xbox CLI",
-    "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-    "score": 145,
-    "date": "2026-12-03T12:13:29.000Z",
-    "note": "69 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50744488"
-   },
-   {
-    "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
-    "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
-    "score": 29,
-    "date": "2026-12-04T15:33:24.000Z",
-    "note": "6 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50762214"
-   },
-   {
-    "title": "GitHub needs collective moderation primitives",
-    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-    "score": 166,
-    "date": "2026-12-07T16:54:26.000Z",
-    "note": "86 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50797440"
-   },
-   {
-    "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-    "url": "https://www.int08h.com/post/p-256-obituary/",
-    "score": 321,
-    "date": "2026-12-07T13:02:00.000Z",
-    "note": "120 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50794739"
-   },
-   {
-    "title": "Disruption with GitHub Actions",
-    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-    "score": 86,
-    "date": "2026-12-07T19:30:37.000Z",
-    "note": "51 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50799396"
-   },
-   {
-    "title": "A Better UTF-8 Automaton",
-    "url": "https://orlp.net/blog/utf8-dfa/",
-    "score": 75,
-    "date": "2026-12-06T12:55:15.000Z",
-    "note": "10 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50783437"
-   },
-   {
-    "title": "Lawmakers Probe Data Security at ID Verification Firms",
-    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-    "score": 161,
-    "date": "2026-12-07T15:19:41.000Z",
-    "note": "58 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50796259"
-   },
-   {
-    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-    "score": 481,
-    "date": "2026-12-07T10:46:20.000Z",
-    "note": "165 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50793627"
-   },
-   {
-    "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-    "url": "https://www.runconverge.com/careers/product-engineer",
+    "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+    "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
     "score": 1,
-    "date": "2026-12-07T17:01:25.000Z",
+    "date": "2026-12-08T07:00:38.000Z",
     "note": "0 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50797518"
+    "discuss": "https://news.ycombinator.com/item?id=50805124"
    },
    {
-    "title": "No New Crops",
-    "url": "https://ambrook.com/offrange/perspective/no-new-crops",
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "score": 360,
+    "date": "2026-12-07T19:49:54.000Z",
+    "note": "106 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50799662"
+   },
+   {
+    "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+    "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+    "score": 37,
+    "date": "2026-12-05T13:28:06.000Z",
+    "note": "16 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50773291"
+   },
+   {
+    "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+    "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+    "score": 70,
+    "date": "2026-12-04T21:40:33.000Z",
+    "note": "57 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50767286"
+   },
+   {
+    "title": "Chrome Prerendering Is Weird",
+    "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
     "score": 12,
-    "date": "2026-12-02T13:00:07.000Z",
-    "note": "2 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50728495"
-   },
-   {
-    "title": "Tesla and SpaceX end talks over merger",
-    "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-    "score": 293,
-    "date": "2026-12-07T12:12:10.000Z",
-    "note": "468 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50794287"
-   },
-   {
-    "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-    "url": "https://github.com/gfire-sigs/gvx",
-    "score": 43,
-    "date": "2026-12-05T15:20:15.000Z",
-    "note": "7 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50774390"
-   },
-   {
-    "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-    "url": "https://arxiv.org/abs/2612.07426",
-    "score": 145,
-    "date": "2026-12-07T16:26:54.000Z",
-    "note": "101 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50797112"
-   },
-   {
-    "title": "Show HN: A map of where your savings would last a lifetime",
-    "url": "https://wheretoretire.app",
-    "score": 51,
-    "date": "2026-12-07T18:50:29.000Z",
-    "note": "39 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50798894"
-   },
-   {
-    "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
-    "url": "https://github.com/gitkb/meta",
-    "score": 18,
-    "date": "2026-12-03T15:07:59.000Z",
-    "note": "2 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50746858"
-   },
-   {
-    "title": "So all software is free as in money now?",
-    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-    "score": 457,
-    "date": "2026-12-07T08:43:46.000Z",
-    "note": "380 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50792816"
-   },
-   {
-    "title": "Boob.horse",
-    "url": "https://boob.horse/",
-    "score": 6,
-    "date": "2026-12-07T22:29:55.000Z",
-    "note": "0 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50801596"
+    "date": "2026-12-05T14:36:12.000Z",
+    "note": "1 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50773985"
    },
    {
     "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
     "url": "https://defyallchallenges.com/",
-    "score": 33,
+    "score": 341,
     "date": "2026-12-07T19:11:24.000Z",
-    "note": "9 yorum",
+    "note": "75 yorum",
     "discuss": "https://news.ycombinator.com/item?id=50799160"
    },
    {
-    "title": "Materia-UI: A Final Fantasy VII UI component library",
-    "url": "https://www.materia-ui.com/",
-    "score": 686,
-    "date": "2026-12-07T14:32:15.000Z",
-    "note": "138 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50795676"
+    "title": "Small acts of kindness matter more than you think (2023)",
+    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+    "score": 372,
+    "date": "2026-12-07T16:44:34.000Z",
+    "note": "213 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50797321"
    },
    {
-    "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-    "url": "https://wasmdroid.dev/",
-    "score": 295,
-    "date": "2026-12-07T09:06:27.000Z",
-    "note": "60 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=50792971"
+    "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+    "url": "https://est900.com/writeup",
+    "score": 38,
+    "date": "2026-12-05T19:27:44.000Z",
+    "note": "1 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50776954"
+   },
+   {
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "score": 555,
+    "date": "2026-12-07T11:35:17.000Z",
+    "note": "149 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50793983"
+   },
+   {
+    "title": "First footage of an anglerfish sucking prey into its toothed maw",
+    "url": "https://www.cbc.ca/lite/story/9.7447059",
+    "score": 93,
+    "date": "2026-12-06T01:50:05.000Z",
+    "note": "22 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50780079"
+   },
+   {
+    "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+    "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+    "score": 37,
+    "date": "2026-12-07T23:50:44.000Z",
+    "note": "28 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50802361"
+   },
+   {
+    "title": "Beyond the Theorem Economy",
+    "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+    "score": 91,
+    "date": "2026-12-07T23:56:19.000Z",
+    "note": "26 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50802424"
+   },
+   {
+    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+    "score": 552,
+    "date": "2026-12-07T10:46:20.000Z",
+    "note": "187 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50793627"
+   },
+   {
+    "title": "Let's Make a Theremin",
+    "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+    "score": 48,
+    "date": "2026-12-07T23:45:13.000Z",
+    "note": "12 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50802312"
+   },
+   {
+    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "score": 139,
+    "date": "2026-12-06T00:55:53.000Z",
+    "note": "68 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50779738"
+   },
+   {
+    "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
+    "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+    "score": 96,
+    "date": "2026-12-04T15:33:24.000Z",
+    "note": "29 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50762214"
+   },
+   {
+    "title": "Tesla and SpaceX end talks over merger",
+    "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+    "score": 353,
+    "date": "2026-12-07T12:12:10.000Z",
+    "note": "577 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50794287"
+   },
+   {
+    "title": "So all software is free as in money now?",
+    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+    "score": 567,
+    "date": "2026-12-07T08:43:46.000Z",
+    "note": "447 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50792816"
+   },
+   {
+    "title": "GitHub needs collective moderation primitives",
+    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "score": 207,
+    "date": "2026-12-07T16:54:26.000Z",
+    "note": "118 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=50797440"
    }
   ],
   "DEV.to": [
    {
     "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
     "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
-    "score": 170,
+    "score": 202,
     "date": "2026-12-06T13:50:17Z",
     "note": "discuss, community, showdev",
     "summary": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026   TL;DR  I built DEV Wrapped 2026, a little year-end recap..."
    },
    {
-    "title": "What was your win this week?",
-    "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
-    "score": 121,
-    "date": "2026-12-04T14:00:00Z",
-    "note": "weeklyretro",
-    "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small..."
-   },
-   {
     "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
     "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
-    "score": 82,
+    "score": 87,
     "date": "2026-12-04T17:14:11Z",
     "note": "ai, womenintech, arduino",
     "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd..."
    },
    {
+    "title": "What was your win this week?",
+    "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+    "score": 123,
+    "date": "2026-12-04T14:00:00Z",
+    "note": "weeklyretro",
+    "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small..."
+   },
+   {
     "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
     "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
-    "score": 166,
+    "score": 167,
     "date": "2026-12-02T17:50:13Z",
     "note": "typescript, opensource, webdev",
     "summary": "Hoi hoi!👋  YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐                                 ..."
@@ -255,15 +247,23 @@
    {
     "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
     "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
-    "score": 78,
+    "score": 79,
     "date": "2026-12-04T19:19:45Z",
     "note": "devchallenge, mlhacks, hackathon",
     "summary": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take..."
    },
    {
+    "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
+    "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+    "score": 93,
+    "date": "2026-12-07T15:10:45Z",
+    "note": "discuss, community, css",
+    "summary": "Hello everyone!  Some of you may already seen the message of the status of our..."
+   },
+   {
     "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
     "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
-    "score": 100,
+    "score": 101,
     "date": "2026-12-04T18:28:40Z",
     "note": "discuss, community, opportunities",
     "summary": "TL;DR  Welcome back to Dev Opportunity Radar! 💙  This is a weekly series where I share..."
@@ -271,23 +271,15 @@
    {
     "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
     "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-    "score": 126,
+    "score": 127,
     "date": "2026-12-04T11:36:26Z",
     "note": "ai, opensource, productivity",
     "summary": "Here's a simplified look at what happens behind the scenes when an AI agent works:   You type a..."
    },
    {
-    "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
-    "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
-    "score": 60,
-    "date": "2026-12-07T15:10:45Z",
-    "note": "discuss, community, css",
-    "summary": "Hello everyone!  Some of you may already seen the message of the status of our..."
-   },
-   {
     "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
     "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
-    "score": 25,
+    "score": 26,
     "date": "2026-12-04T14:10:23Z",
     "note": "codenewbie, ai, beginners",
     "summary": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your..."
@@ -295,7 +287,7 @@
    {
     "title": "The latent heat of developer tools",
     "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
-    "score": 19,
+    "score": 29,
     "date": "2026-12-07T14:11:25Z",
     "note": "devtools, devrel, productivity",
     "summary": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster..."
@@ -303,15 +295,39 @@
    {
     "title": "Necoz Has 53 Cats and Still No House!! 🐈💥",
     "url": "https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b",
-    "score": 99,
+    "score": 102,
     "date": "2026-12-06T12:30:42Z",
     "note": "necoz, opensource, community",
     "summary": "Hoi hoi! 😸  It's Sinterklaas season here in the Netherlands! 🎅🎁  Apparently, Sinterklaas brought us..."
    },
    {
+    "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+    "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+    "score": 53,
+    "date": "2026-12-08T06:24:53Z",
+    "note": "discuss, ai, career",
+    "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half..."
+   },
+   {
+    "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+    "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+    "score": 108,
+    "date": "2026-12-05T12:22:36Z",
+    "note": "ai, buildinpublic, opensource",
+    "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want..."
+   },
+   {
+    "title": "🐾 DEV Pet Corner #9: Show Us Your Pets!",
+    "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9",
+    "score": 89,
+    "date": "2026-12-06T18:19:47Z",
+    "note": "discuss, community, watercooler",
+    "summary": "TL;DR  DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break..."
+   },
+   {
     "title": "The Third Cup: A Place to Land",
     "url": "https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec",
-    "score": 114,
+    "score": 116,
     "date": "2026-12-03T09:14:18Z",
     "note": "discuss, career, programming",
     "summary": "A quiet afternoon, a delayed release, and a few questions left for another cup.              The..."
@@ -319,26 +335,10 @@
    {
     "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
     "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
-    "score": 41,
+    "score": 42,
     "date": "2026-12-03T15:40:37Z",
     "note": "ai, googlecloud, gemini",
     "summary": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and..."
-   },
-   {
-    "title": "🐾 DEV Pet Corner #9: Show Us Your Pets!",
-    "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9",
-    "score": 83,
-    "date": "2026-12-06T18:19:47Z",
-    "note": "discuss, community, watercooler",
-    "summary": "TL;DR  DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break..."
-   },
-   {
-    "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-    "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-    "score": 91,
-    "date": "2026-12-05T12:22:36Z",
-    "note": "ai, buildinpublic, opensource",
-    "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want..."
    },
    {
     "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
@@ -359,10 +359,18 @@
    {
     "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
     "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
-    "score": 63,
+    "score": 65,
     "date": "2026-12-06T18:28:42Z",
     "note": "ai, agents, civictech",
     "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a..."
+   },
+   {
+    "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
+    "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+    "score": 57,
+    "date": "2026-12-03T16:30:00Z",
+    "note": "productivity, learning, career",
+    "summary": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead."
    },
    {
     "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
@@ -373,17 +381,9 @@
     "summary": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code in eight in a 127k-token document. The 4 GB card takes 27 minutes to read it."
    },
    {
-    "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
-    "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
-    "score": 56,
-    "date": "2026-12-03T16:30:00Z",
-    "note": "productivity, learning, career",
-    "summary": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead."
-   },
-   {
     "title": "The Café Replaced Its Espresso Machine. Then Nobody Could Find Their Coffee",
     "url": "https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k",
-    "score": 51,
+    "score": 52,
     "date": "2026-12-04T14:52:50Z",
     "note": "discuss, api, testing",
     "summary": "The espresso machine at the café was called Gerald. It was a bean-to-cup model: you pressed a button,..."
@@ -399,7 +399,7 @@
    {
     "title": "🛠️🐈 Catbot's Job Hunting Tool",
     "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
-    "score": 41,
+    "score": 42,
     "date": "2026-12-03T01:28:37Z",
     "note": "ai, webdev, productivity",
     "summary": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job..."
@@ -407,7 +407,7 @@
    {
     "title": "I built a Necoz-inspired website to see who doesn't follow you back on GitHub 🙈🙉",
     "url": "https://dev.to/necoz/i-built-a-necoz-inspired-website-to-see-who-doesnt-follow-you-back-on-github-570g",
-    "score": 55,
+    "score": 61,
     "date": "2026-12-07T12:10:48Z",
     "note": "opensource, github, showdev",
     "summary": "Personally, I'm a much bigger fan of a \"connections\" model, the kind LinkedIn uses, than the..."
@@ -439,7 +439,7 @@
    {
     "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
     "url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
-    "score": 69,
+    "score": 71,
     "date": "2026-12-06T04:53:46Z",
     "note": "watercooler, discuss, learning",
     "summary": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three..."
@@ -451,104 +451,184 @@
     "date": "2026-12-04T15:01:10Z",
     "note": "mcp, claude, opensource",
     "summary": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a..."
-   },
-   {
-    "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory",
-    "url": "https://dev.to/amananandrai/pip-the-robot-who-forgot-everything-a-storybook-guide-to-ai-agent-memory-10cp",
-    "score": 30,
-    "date": "2026-12-03T00:16:26Z",
-    "note": "ai, agents, rag",
-    "summary": "Once upon a time, a little robot forgot everything   Once upon a time, in a cozy village..."
    }
   ],
   "Lobsters": [
    {
-    "title": "Sans AI reads fine to AI. It doesn't read at all to me",
-    "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
-    "score": 43,
-    "date": "2026-12-07T07:32:28.079-06:00",
-    "note": "a11y",
-    "discuss": "https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all"
-   },
-   {
-    "title": "Economics be damned",
-    "url": "https://blog.happyfellow.dev/economics-be-damned/",
-    "score": 24,
-    "date": "2026-12-07T05:00:16.632-06:00",
-    "note": "practices",
-    "discuss": "https://lobste.rs/s/umppdv/economics_be_damned"
-   },
-   {
     "title": "The Tech Stack for My First Book",
     "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
-    "score": 13,
+    "score": 27,
     "date": "2026-12-07T09:58:54.507-06:00",
     "note": "programming",
     "discuss": "https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book"
    },
    {
+    "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+    "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+    "score": 48,
+    "date": "2026-12-07T07:32:28.079-06:00",
+    "note": "a11y",
+    "discuss": "https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all"
+   },
+   {
     "title": "Document Everything",
     "url": "https://gracefulliberty.com/articles/document-everything/",
-    "score": 16,
+    "score": 25,
     "date": "2026-12-07T07:58:27.076-06:00",
     "note": "practices",
     "discuss": "https://lobste.rs/s/y9vqdq/document_everything"
    },
    {
-    "title": "Yes, P-256 is probably cooked",
-    "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-    "score": 29,
-    "date": "2026-12-07T04:03:24.094-06:00",
+    "title": "Economics be damned",
+    "url": "https://blog.happyfellow.dev/economics-be-damned/",
+    "score": 25,
+    "date": "2026-12-07T05:00:16.632-06:00",
+    "note": "practices",
+    "discuss": "https://lobste.rs/s/umppdv/economics_be_damned"
+   },
+   {
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "url": "https://mrbruh.com/zoom/",
+    "score": 14,
+    "date": "2026-12-07T19:29:41.116-06:00",
     "note": "security",
-    "discuss": "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked"
-   },
-   {
-    "title": "Security incident follow-up",
-    "url": "https://hex.pm/blog/security-incident-follow-up",
-    "score": 17,
-    "date": "2026-12-07T10:25:49.042-06:00",
-    "note": "elixir, erlang, gleam, security",
-    "discuss": "https://lobste.rs/s/kyajp0/security_incident_follow_up"
-   },
-   {
-    "title": "How I Found an RCE on www.google.com",
-    "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
-    "score": 16,
-    "date": "2026-12-07T05:58:00.687-06:00",
-    "note": "security",
-    "discuss": "https://lobste.rs/s/nfuztb/how_i_found_rce_on_www_google_com"
-   },
-   {
-    "title": "GitHub needs collective moderation primitives",
-    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-    "score": 10,
-    "date": "2026-12-07T11:28:30.984-06:00",
-    "note": "culture",
-    "discuss": "https://lobste.rs/s/xjqjem/github_needs_collective_moderation"
-   },
-   {
-    "title": "The CertiRocq Verified Compiler",
-    "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-    "score": 12,
-    "date": "2026-12-07T08:08:49.717-06:00",
-    "note": "compilers, formalmethods",
-    "discuss": "https://lobste.rs/s/hcx5ym/certirocq_verified_compiler"
+    "discuss": "https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video"
    },
    {
     "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
     "url": "https://agus.red/writeups/tcp-port-hijack/",
-    "score": 5,
+    "score": 14,
     "date": "2026-12-07T16:03:33.565-06:00",
     "note": "linux, security",
     "discuss": "https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve"
    },
    {
+    "title": "Gödel’s letter to von Neumann",
+    "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
+    "score": 9,
+    "date": "2026-12-07T21:14:49.020-06:00",
+    "note": "math, pdf",
+    "discuss": "https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann"
+   },
+   {
+    "title": "Yes, P-256 is probably cooked",
+    "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "score": 32,
+    "date": "2026-12-07T04:03:24.094-06:00",
+    "note": "security",
+    "discuss": "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked"
+   },
+   {
     "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
     "url": "https://kerkour.com/rust-fast-cryptography",
-    "score": 3,
+    "score": 10,
     "date": "2026-12-07T14:22:45.978-06:00",
     "note": "cryptography, rust",
     "discuss": "https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no"
+   },
+   {
+    "title": "Security incident follow-up",
+    "url": "https://hex.pm/blog/security-incident-follow-up",
+    "score": 29,
+    "date": "2026-12-07T10:25:49.042-06:00",
+    "note": "elixir, erlang, gleam, security",
+    "discuss": "https://lobste.rs/s/kyajp0/security_incident_follow_up"
+   },
+   {
+    "title": "If you use Tokio, you should override the default allocator",
+    "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+    "score": 11,
+    "date": "2026-12-07T16:33:54.395-06:00",
+    "note": "performance, rust",
+    "discuss": "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override"
+   },
+   {
+    "title": "Playing Whack-a-Mole with Syslinux",
+    "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
+    "score": 2,
+    "date": "2026-12-08T02:17:16.976-06:00",
+    "note": "linux",
+    "discuss": "https://lobste.rs/s/rmsuoi/playing_whack_mole_with_syslinux"
+   },
+   {
+    "title": "How to Stop Generic Type Explosion in Rust",
+    "url": "https://edvong.com/stop-generic-type-explosion/",
+    "score": 13,
+    "date": "2026-12-07T14:28:11.811-06:00",
+    "note": "compilers, rust",
+    "discuss": "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust"
+   },
+   {
+    "title": "GitHub needs collective moderation primitives",
+    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "score": 17,
+    "date": "2026-12-07T11:28:30.984-06:00",
+    "note": "culture",
+    "discuss": "https://lobste.rs/s/xjqjem/github_needs_collective_moderation"
+   },
+   {
+    "title": "How is ARM so cheap??",
+    "url": "https://blog.costgraph.ai/how-is-arm-so-cheap/",
+    "score": 1,
+    "date": "2026-12-08T03:28:09.592-06:00",
+    "note": "linux",
+    "discuss": "https://lobste.rs/s/qstuhc/how_is_arm_so_cheap"
+   },
+   {
+    "title": "Practical recommendations from the NSA cryptography advisory",
+    "url": "https://hashman.ca/nsa-advisory/",
+    "score": 3,
+    "date": "2026-12-07T22:37:20.069-06:00",
+    "note": "cryptography, security",
+    "discuss": "https://lobste.rs/s/htwgu1/practical_recommendations_from_nsa"
+   },
+   {
+    "title": "The CertiRocq Verified Compiler",
+    "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+    "score": 17,
+    "date": "2026-12-07T08:08:49.717-06:00",
+    "note": "compilers, formalmethods",
+    "discuss": "https://lobste.rs/s/hcx5ym/certirocq_verified_compiler"
+   },
+   {
+    "title": "How I Found an RCE on www.google.com",
+    "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+    "score": 18,
+    "date": "2026-12-07T05:58:00.687-06:00",
+    "note": "security",
+    "discuss": "https://lobste.rs/s/nfuztb/how_i_found_rce_on_www_google_com"
+   },
+   {
+    "title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
+    "url": "https://arxiv.org/abs/2612.07426",
+    "score": 7,
+    "date": "2026-12-07T15:41:47.942-06:00",
+    "note": "networking, security",
+    "discuss": "https://lobste.rs/s/9m3mpu/exit_signs_deep_dive_into_backhaul"
+   },
+   {
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "score": 3,
+    "date": "2026-12-07T18:14:13.754-06:00",
+    "note": "ai, math",
+    "discuss": "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n"
+   },
+   {
+    "title": "More progress on the book",
+    "url": "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/",
+    "score": 8,
+    "date": "2026-12-07T12:40:33.814-06:00",
+    "note": "book, haskell, plt",
+    "discuss": "https://lobste.rs/s/5bvl2n/more_progress_on_book"
+   },
+   {
+    "title": "What are the filter / map / reduce of error handling?",
+    "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+    "score": 28,
+    "date": "2026-12-06T12:51:47.684-06:00",
+    "note": "plt",
+    "discuss": "https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling"
    },
    {
     "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
@@ -559,107 +639,19 @@
     "discuss": "https://lobste.rs/s/rrb90x/using_4016017_threads_asynchronous"
    },
    {
-    "title": "What are the filter / map / reduce of error handling?",
-    "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
-    "score": 25,
-    "date": "2026-12-06T12:51:47.684-06:00",
-    "note": "plt",
-    "discuss": "https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling"
-   },
-   {
     "title": "The Last Human Release of SQLite",
     "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
-    "score": 32,
+    "score": 35,
     "date": "2026-12-06T15:35:36.618-06:00",
     "note": "databases, person",
     "discuss": "https://lobste.rs/s/cljmxt/last_human_release_sqlite"
-   },
-   {
-    "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-    "url": "https://www.int08h.com/post/p-256-obituary/",
-    "score": 10,
-    "date": "2026-12-07T13:41:41.371-06:00",
-    "note": "cryptography, satire",
-    "discuss": "https://lobste.rs/s/hpqjkc/p_256_workhorse_elliptic_curve_dies_at_29"
-   },
-   {
-    "title": "How to Stop Generic Type Explosion in Rust",
-    "url": "https://edvong.com/stop-generic-type-explosion/",
-    "score": 4,
-    "date": "2026-12-07T14:28:11.811-06:00",
-    "note": "compilers, rust",
-    "discuss": "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust"
-   },
-   {
-    "title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
-    "url": "https://arxiv.org/abs/2612.07426",
-    "score": 3,
-    "date": "2026-12-07T15:41:47.942-06:00",
-    "note": "networking, security",
-    "discuss": "https://lobste.rs/s/9m3mpu/exit_signs_deep_dive_into_backhaul"
-   },
-   {
-    "title": "Create your own TLA+ tools",
-    "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial/",
-    "score": 14,
-    "date": "2026-12-06T17:25:42.369-06:00",
-    "note": "formalmethods",
-    "discuss": "https://lobste.rs/s/l0hqnc/create_your_own_tla_tools"
-   },
-   {
-    "title": "More progress on the book",
-    "url": "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/",
-    "score": 3,
-    "date": "2026-12-07T12:40:33.814-06:00",
-    "note": "book, haskell, plt",
-    "discuss": "https://lobste.rs/s/5bvl2n/more_progress_on_book"
-   },
-   {
-    "title": "Steadfast Update III - It's Coming Together",
-    "url": "https://noteflakes.com/articles/2026-12-07-steadfast-update-3",
-    "score": 4,
-    "date": "2026-12-07T02:18:16.164-06:00",
-    "note": "ruby",
-    "discuss": "https://lobste.rs/s/e9pgdz/steadfast_update_iii_it_s_coming_together"
-   },
-   {
-    "title": "If you use Tokio, you should override the default allocator",
-    "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
-    "score": 1,
-    "date": "2026-12-07T16:33:54.395-06:00",
-    "note": "performance, rust",
-    "discuss": "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override"
-   },
-   {
-    "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
-    "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
-    "score": 23,
-    "date": "2026-12-06T05:46:49.032-06:00",
-    "note": "ai, hardware, linux, mac",
-    "discuss": "https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap"
-   },
-   {
-    "title": "The command element",
-    "url": "https://heydonworks.com/article/the-command-element/",
-    "score": 5,
-    "date": "2026-12-07T03:57:31.495-06:00",
-    "note": "a11y, web",
-    "discuss": "https://lobste.rs/s/rmmym3/command_element"
-   },
-   {
-    "title": "A shallow dive into formal verification",
-    "url": "https://vitalik.eth.limo/general/2026/05/18/fv.html",
-    "score": 3,
-    "date": "2026-12-07T06:49:53.571-06:00",
-    "note": "formalmethods",
-    "discuss": "https://lobste.rs/s/7qmuih/shallow_dive_into_formal_verification"
    }
   ],
   "GitHub": [
    {
     "title": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "score": 12670,
+    "score": 13282,
     "date": "2026-12-02T18:09:07Z",
     "note": "Rust",
     "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
@@ -667,7 +659,7 @@
    {
     "title": "larpcity/larp",
     "url": "https://github.com/larpcity/larp",
-    "score": 9194,
+    "score": 10255,
     "date": "2026-12-05T11:09:19Z",
     "note": "HLSL",
     "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
@@ -675,31 +667,31 @@
    {
     "title": "mxhm11cr/WSM",
     "url": "https://github.com/mxhm11cr/WSM",
-    "score": 5047,
+    "score": 5366,
     "date": "2026-12-02T08:36:55Z",
     "note": "C++",
     "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
    },
    {
-    "title": "openai/mcpfs",
-    "url": "https://github.com/openai/mcpfs",
-    "score": 2968,
-    "date": "2026-12-01T22:52:12Z",
-    "note": "Rust",
-    "summary": "MCP Filesystem Tools"
-   },
-   {
     "title": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "score": 2319,
+    "score": 3058,
     "date": "2026-12-06T05:12:35Z",
     "note": "JavaScript",
     "summary": "Game-Anything: Play Games. Learn Anything"
    },
    {
+    "title": "MiniMax-AI/MFlashKV",
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "score": 2050,
+    "date": "2026-12-05T06:13:39Z",
+    "note": "C++",
+    "summary": null
+   },
+   {
     "title": "luka0x12/Lyra",
     "url": "https://github.com/luka0x12/Lyra",
-    "score": 1812,
+    "score": 1844,
     "date": "2026-12-02T20:52:39Z",
     "note": "Python",
     "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
@@ -707,39 +699,15 @@
    {
     "title": "xikhar/pixelcore",
     "url": "https://github.com/xikhar/pixelcore",
-    "score": 1449,
+    "score": 1680,
     "date": "2026-12-04T00:52:37Z",
     "note": "JavaScript",
     "summary": "An Agent Skill for making pixel art games and animations"
    },
    {
-    "title": "MiniMax-AI/MFlashKV",
-    "url": "https://github.com/MiniMax-AI/MFlashKV",
-    "score": 1436,
-    "date": "2026-12-05T06:13:39Z",
-    "note": "C++",
-    "summary": null
-   },
-   {
-    "title": "paipiange/uncensored-nsfw-ai-zh",
-    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-    "score": 1351,
-    "date": "2026-12-01T11:45:03Z",
-    "note": "HTML",
-    "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
-   },
-   {
-    "title": "seeARMS/keystone",
-    "url": "https://github.com/seeARMS/keystone",
-    "score": 1314,
-    "date": "2026-12-01T19:40:17Z",
-    "note": "Python",
-    "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
-   },
-   {
     "title": "google-deepmind/formal-papers",
     "url": "https://github.com/google-deepmind/formal-papers",
-    "score": 1270,
+    "score": 1340,
     "date": "2026-12-04T17:14:54Z",
     "note": "Lean",
     "summary": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
@@ -747,63 +715,63 @@
    {
     "title": "MiniMax-AI/MiniMax-M4",
     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-    "score": 1181,
+    "score": 1211,
     "date": "2026-12-03T07:05:26Z",
     "note": "",
     "summary": null
    },
    {
-    "title": "RX-003/g1-multiline-research",
-    "url": "https://github.com/RX-003/g1-multiline-research",
-    "score": 1085,
-    "date": "2026-12-03T15:07:52Z",
-    "note": "Python",
-    "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单"
-   },
-   {
     "title": "atomsprout/vphone-windows",
     "url": "https://github.com/atomsprout/vphone-windows",
-    "score": 902,
+    "score": 1140,
     "date": "2026-12-06T02:37:02Z",
     "note": "PowerShell",
     "summary": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
    },
    {
-    "title": "DimitriFourny/vibeOS",
-    "url": "https://github.com/DimitriFourny/vibeOS",
-    "score": 862,
-    "date": "2026-12-04T07:40:42Z",
-    "note": "Rust",
-    "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
-   },
-   {
-    "title": "sarvarbekabdupattoyev/dictator-win",
-    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-    "score": 819,
-    "date": "2026-12-03T11:33:09Z",
+    "title": "RX-003/g1-multiline-research",
+    "url": "https://github.com/RX-003/g1-multiline-research",
+    "score": 1140,
+    "date": "2026-12-03T15:07:52Z",
     "note": "Python",
-    "summary": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph."
+    "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单"
    },
    {
     "title": "datawhalechina/how-agentic",
     "url": "https://github.com/datawhalechina/how-agentic",
-    "score": 781,
+    "score": 1065,
     "date": "2026-12-04T11:00:47Z",
     "note": "Python",
     "summary": "📚 《从零开始设计智能体》"
    },
    {
+    "title": "DimitriFourny/vibeOS",
+    "url": "https://github.com/DimitriFourny/vibeOS",
+    "score": 881,
+    "date": "2026-12-04T07:40:42Z",
+    "note": "Rust",
+    "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
+   },
+   {
     "title": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "score": 716,
+    "score": 859,
     "date": "2026-12-03T19:33:16Z",
     "note": "Rust",
     "summary": "Blender MCP, in Rust. 20x faster tool calls."
    },
    {
+    "title": "sarvarbekabdupattoyev/dictator-win",
+    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+    "score": 818,
+    "date": "2026-12-03T11:33:09Z",
+    "note": "Python",
+    "summary": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph."
+   },
+   {
     "title": "nvdriver/nvdriver-windows",
     "url": "https://github.com/nvdriver/nvdriver-windows",
-    "score": 713,
+    "score": 811,
     "date": "2026-12-03T00:52:13Z",
     "note": "Rust",
     "summary": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver"
@@ -811,15 +779,23 @@
    {
     "title": "VRonGitHub/RustCord",
     "url": "https://github.com/VRonGitHub/RustCord",
-    "score": 689,
+    "score": 705,
     "date": "2026-12-02T18:00:25Z",
     "note": "Rust",
     "summary": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."
    },
    {
+    "title": "sai2fast/zword",
+    "url": "https://github.com/sai2fast/zword",
+    "score": 702,
+    "date": "2026-12-07T06:58:03Z",
+    "note": "Rust",
+    "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+   },
+   {
     "title": "huladabang/luci-theme-maofan",
     "url": "https://github.com/huladabang/luci-theme-maofan",
-    "score": 635,
+    "score": 698,
     "date": "2026-12-02T13:34:33Z",
     "note": "JavaScript",
     "summary": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘"
@@ -827,7 +803,7 @@
    {
     "title": "BilibiliSponsorBlock/plugin",
     "url": "https://github.com/BilibiliSponsorBlock/plugin",
-    "score": 628,
+    "score": 695,
     "date": "2026-12-05T08:21:46Z",
     "note": "TypeScript",
     "summary": "小电视空降助手（Re 复活版？）"
@@ -835,168 +811,184 @@
    {
     "title": "vercel-labs/tui",
     "url": "https://github.com/vercel-labs/tui",
-    "score": 615,
+    "score": 633,
     "date": "2026-12-05T01:34:25Z",
     "note": "TypeScript",
     "summary": "Fast terminal apps in TypeScript, compiled to native"
    },
    {
-    "title": "l0K1ngg/how-to-train-your-gpt-zh",
-    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "score": 551,
-    "date": "2026-12-01T09:45:30Z",
-    "note": "Jupyter Notebook",
-    "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
+    "title": "liebridunin1973/meshmuse",
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "score": 632,
+    "date": "2026-12-07T01:16:07Z",
+    "note": "",
+    "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
    },
    {
-    "title": "sidharthrajaram/walle",
-    "url": "https://github.com/sidharthrajaram/walle",
+    "title": "aporiafox/AI-Xue",
+    "url": "https://github.com/aporiafox/AI-Xue",
+    "score": 591,
+    "date": "2026-12-04T04:57:01Z",
+    "note": "Typst",
+    "summary": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）"
+   },
+   {
+    "title": "shengshu-ai/Vidu-S3",
+    "url": "https://github.com/shengshu-ai/Vidu-S3",
     "score": 530,
-    "date": "2026-12-01T21:06:56Z",
-    "note": "Swift",
-    "summary": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension."
+    "date": "2026-12-07T12:41:56Z",
+    "note": "Python",
+    "summary": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
+   },
+   {
+    "title": "Kenzamn/lily",
+    "url": "https://github.com/Kenzamn/lily",
+    "score": 521,
+    "date": "2026-12-02T22:51:25Z",
+    "note": "HTML",
+    "summary": null
    }
   ],
   "Hugging Face": [
    {
-    "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
-    "url": "https://huggingface.co/papers/2612.04896",
+    "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+    "url": "https://huggingface.co/papers/2612.02290",
     "score": 1,
-    "date": "2026-12-03T00:00:00.000Z",
-    "summary": "Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery. A vision-language orchestrator that hands a VLA one subgoal at a time can follow such instructions, but the"
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinemen"
    },
    {
-    "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
-    "url": "https://huggingface.co/papers/2612.06252",
-    "score": 4,
-    "date": "2026-12-03T00:00:00.000Z",
-    "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated thei"
-   },
-   {
-    "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
-    "url": "https://huggingface.co/papers/2612.07598",
-    "score": 1,
-    "date": "2026-12-04T00:00:00.000Z",
-    "summary": "Models trained on millions of online chess games can predict which move a human player of a given rating will choose. Standard chess, however, rewards memorization of opening theory, making it unclear how well these models generalize beyond familiar openings. We study this questi"
-   },
-   {
-    "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
-    "url": "https://huggingface.co/papers/2612.06478",
-    "score": 2,
-    "date": "2026-12-03T00:00:00.000Z",
-    "summary": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for strongest capability, and reasoning-action-observation joint ag"
-   },
-   {
-    "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-    "url": "https://huggingface.co/papers/2612.06945",
-    "score": 2,
-    "date": "2026-12-04T00:00:00.000Z",
-    "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agenti"
-   },
-   {
-    "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
-    "url": "https://huggingface.co/papers/2612.07837",
-    "score": 1,
-    "date": "2026-12-04T00:00:00.000Z",
-    "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of t"
-   },
-   {
-    "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-    "url": "https://huggingface.co/papers/2612.07857",
+    "title": "MemCWM: Memory for Revisits in Code World Models",
+    "url": "https://huggingface.co/papers/2612.06486",
     "score": 0,
-    "date": "2026-12-04T00:00:00.000Z",
-    "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what thi"
+    "date": "2026-12-03T00:00:00.000Z",
+    "summary": "A code world model keeps its world as code and renders it with a video model through a proxy of depth and semantic classes. Structure persists in the code, but appearance exists only in the frames the renderer generated, and the renderer sees only a few seconds of them: when the "
    },
    {
-    "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
-    "url": "https://huggingface.co/papers/2612.07718",
+    "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",
+    "url": "https://huggingface.co/papers/2612.11602",
+    "score": 1,
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "A streaming video assistant must decide when to speak proactively, and remember what it has seen in the past in a memory-efficient manner. Learning when to speak or remain silent requires dense and fine-grained temporal annotation. To this end, we propose two complementary synthe"
+   },
+   {
+    "title": "What Learned KV-Cache Compensation Actually Repairs",
+    "url": "https://huggingface.co/papers/2612.11620",
+    "score": 1,
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "Methods that compress the key-value (KV) cache of a pretrained Transformer keep some past tokens and discard the rest, and many add a compact compensation for the discarded tokens, such as their mean key and value. Training-free compensations help little, and the learned ones we "
+   },
+   {
+    "title": "TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs",
+    "url": "https://huggingface.co/papers/2612.10823",
+    "score": 1,
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "Diffusion Transformers (DiTs) have strong generative capabilities, but their large parameter counts limit deployment efficiency. Existing depth-pruning approaches reduce model size by removing redundant Transformer blocks directly, often at the cost of degraded generation quality"
+   },
+   {
+    "title": "Unified Continuous Diffusion for Multimodal Modeling",
+    "url": "https://huggingface.co/papers/2612.06732",
+    "score": 17,
+    "date": "2026-12-04T00:00:00.000Z",
+    "summary": "Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous "
+   },
+   {
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "url": "https://huggingface.co/papers/2612.07980",
     "score": 2,
     "date": "2026-12-04T00:00:00.000Z",
-    "summary": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven thinki"
+    "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted act"
    },
    {
-    "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-    "url": "https://huggingface.co/papers/2612.07331",
-    "score": 8,
-    "date": "2026-12-04T00:00:00.000Z",
-    "summary": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit"
-   },
-   {
-    "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
-    "url": "https://huggingface.co/papers/2611.02509",
-    "score": 8,
-    "date": "2026-12-04T00:00:00.000Z",
-    "summary": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers. Such subliminal learning can pass on unwanted traits. The intuitive defence is to find and forbid the tokens"
-   },
-   {
-    "title": "Asynchronous Agentic Poisoning",
-    "url": "https://huggingface.co/papers/2612.06851",
-    "score": 14,
-    "date": "2026-12-04T00:00:00.000Z",
-    "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. "
-   },
-   {
-    "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
-    "url": "https://huggingface.co/papers/2612.04585",
-    "score": 2,
+    "title": "CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation",
+    "url": "https://huggingface.co/papers/2612.03308",
+    "score": 1,
     "date": "2026-12-02T00:00:00.000Z",
-    "summary": "Modern image generators are trained to follow text instructions, yet text alone struggles on vision tasks that demand exact pixel layouts and output formats. We hypothesize that such large-scale pretraining already gives these models broad visual knowledge, and that all we need i"
+    "summary": "In this paper, we present CHARM, a Compressible Hilbert Order AutoRegressive Model that jointly considers spatial locality and inference efficiency in generation-order design. CHARM adopts the Hilbert order, a recursively constructed traversal that keeps contiguous intervals in t"
    },
    {
-    "title": "InterPlay: Bridging Physical Simulation and Flexible Video Generation",
-    "url": "https://huggingface.co/papers/2612.05419",
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "url": "https://huggingface.co/papers/2612.11702",
     "score": 1,
-    "date": "2026-12-03T00:00:00.000Z",
-    "summary": "Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often violate basic physics. Grounding generation in a physics simulator is a promising remedy, but existing simulation-grounded pipelines are rigid: they are tailored to s"
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and vary"
    },
    {
-    "title": "A symplectic genus 2 surface in an exotic CP^2#2mathbb{CP}^2 with simply connected complement",
-    "url": "https://huggingface.co/papers/2612.00541",
-    "score": 0,
-    "date": "2026-11-30T00:00:00.000Z",
-    "summary": "Let B denote the simply connected minimal symplectic closed 4-manifold homeomorphic to CP^2#2mathbb{CP}^2 constructed in arXiv:2608.21997. We show that B contains a square-zero genus-two symplectic surface Σ with trivial normal bundle and simply connected complement."
-   },
-   {
-    "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-    "url": "https://huggingface.co/papers/2612.06456",
-    "score": 2,
-    "date": "2026-12-03T00:00:00.000Z",
-    "summary": "In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when t"
-   },
-   {
-    "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-    "url": "https://huggingface.co/papers/2612.07985",
-    "score": 4,
+    "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
+    "url": "https://huggingface.co/papers/2612.10944",
+    "score": 3,
     "date": "2026-12-04T00:00:00.000Z",
-    "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely "
+    "summary": "World action models (WAMs) provide temporal supervision for robot control by predicting how observations evolve in demonstrations. Existing approaches, however, commonly predict targets in a fixed visual representation space, or rely on costly sampling-based planning over visual "
    },
    {
-    "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
-    "url": "https://huggingface.co/papers/2612.05699",
-    "score": 21,
-    "date": "2026-12-03T00:00:00.000Z",
-    "summary": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the visi"
+    "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+    "url": "https://huggingface.co/papers/2612.10041",
+    "score": 7,
+    "date": "2026-12-06T00:00:00.000Z",
+    "summary": "We present Bielik 11B v3.2, a multilingual post-training iteration of the Bielik 11B v3 series. It delivers improvements in language understanding, reasoning, instruction following, tool use, and agentic capabilities without increasing the model size. It is built on the depth-ups"
    },
    {
-    "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
-    "url": "https://huggingface.co/papers/2612.04855",
-    "score": 14,
-    "date": "2026-12-03T00:00:00.000Z",
-    "summary": "Generating 3D assets from text, images, or multiple views requires reconciling semantic understanding with geometric precision. Yet existing 3D generators largely specialize in individual input modalities, and it remains unclear how to unify them without sacrificing generation qu"
+    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+    "url": "https://huggingface.co/papers/2612.11533",
+    "score": 12,
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. "
    },
    {
-    "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
-    "url": "https://huggingface.co/papers/2611.39249",
+    "title": "ManyUp: Multi-View Any Feature Upsampling",
+    "url": "https://huggingface.co/papers/2612.10935",
+    "score": 33,
+    "date": "2026-12-04T00:00:00.000Z",
+    "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approache"
+   },
+   {
+    "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+    "url": "https://huggingface.co/papers/2612.11007",
+    "score": 28,
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability "
+   },
+   {
+    "title": "CarryQ: Temporal Error Compensation for Robot Action Tokenization",
+    "url": "https://huggingface.co/papers/2611.35389",
     "score": 1,
-    "date": "2026-11-29T00:00:00.000Z",
-    "summary": "Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it. Steering adjusts a policy to"
+    "date": "2026-11-26T00:00:00.000Z",
+    "summary": "Accurately reconstructing individual robot actions does not necessarily preserve the motion commanded by their sequence. In fine manipulation, small quantization errors can reinforce across successive movements, producing substantial cumulative discrepancies that pointwise accura"
    },
    {
-    "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-    "url": "https://huggingface.co/papers/2611.33165",
-    "score": 8,
-    "date": "2026-10-04T00:00:00.000Z",
-    "summary": "AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to a formal"
+    "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+    "url": "https://huggingface.co/papers/2611.40377",
+    "score": 1,
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "Chain-of-thought (CoT) reasons one token at a time, and latent methods that skip the tokens think in a fixed number of slots, so neither can simply think longer when a problem is deeper than anything seen in training. We introduce StepJEPA, which makes one logical step the unit o"
+   },
+   {
+    "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
+    "url": "https://huggingface.co/papers/2612.10880",
+    "score": 1,
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "As large language models (LLMs) become embedded across news production and distribution, including writing, editing, agentic journalism, and recommendation systems, they increasingly shape the emotional framing through which news influences public perception and interpretation. W"
+   },
+   {
+    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "url": "https://huggingface.co/papers/2612.11222",
+    "score": 86,
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models captur"
+   },
+   {
+    "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+    "url": "https://huggingface.co/papers/2612.11034",
+    "score": 6,
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "Compositional 3D scene reconstruction from a single-view image faces a fundamental dilemma: prioritizing visual alignment induces severe physical interpenetration and instability, while enforcing physical constraints in isolation distorts appearance. To resolve this, we present V"
+   },
+   {
+    "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+    "url": "https://huggingface.co/papers/2612.10531",
+    "score": 20,
+    "date": "2026-12-07T00:00:00.000Z",
+    "summary": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by Wan2.2-I2V-A14B take a median of 1.60,s to fall half of the real drop, aga"
    }
   ]
  }
