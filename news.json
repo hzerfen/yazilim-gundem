@@ -1,238 +1,238 @@
 {
- "updated": "2026-12-27T21:49:01.421Z",
+ "updated": "2026-12-28T01:54:53.575Z",
  "sources": {
   "Hacker News": [
    {
-    "title": "Pulling Up the Ladder, Locking Down the Future",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "score": 69,
+    "date": "2026-12-28T00:56:44.000Z",
+    "note": "27 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51080048"
+   },
+   {
+    "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "url": "https://status.ansible.community",
+    "score": 34,
+    "date": "2026-12-28T00:46:43.000Z",
+    "note": "3 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51079983"
+   },
+   {
+    "title": "Pulling up the ladder, locking down the future",
     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-    "score": 548,
+    "score": 1056,
     "date": "2026-12-27T15:02:38.000Z",
-    "note": "231 yorum",
+    "note": "481 yorum",
     "discuss": "https://news.ycombinator.com/item?id=51074546"
    },
    {
     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
     "url": "http://chunkofcoal.com/posts/gpu-json/",
-    "score": 347,
+    "score": 464,
     "date": "2026-12-27T16:51:00.000Z",
-    "note": "64 yorum",
+    "note": "87 yorum",
     "discuss": "https://news.ycombinator.com/item?id=51075712"
-   },
-   {
-    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "score": 301,
-    "date": "2026-12-27T13:29:24.000Z",
-    "note": "216 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51073598"
    },
    {
     "title": "Everything I know about arithmetic tensor geometry",
     "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-    "score": 42,
+    "score": 129,
     "date": "2026-12-25T02:05:02.000Z",
-    "note": "14 yorum",
+    "note": "35 yorum",
     "discuss": "https://news.ycombinator.com/item?id=51045308"
    },
    {
     "title": "New Collision Attacks on SHA-512",
     "url": "https://eprint.iacr.org/2026/3595",
-    "score": 486,
+    "score": 549,
     "date": "2026-12-27T11:10:56.000Z",
-    "note": "155 yorum",
+    "note": "170 yorum",
     "discuss": "https://news.ycombinator.com/item?id=51072633"
    },
    {
-    "title": "Model_Citizens: 40th Chaos Communication Congress",
-    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-    "score": 177,
-    "date": "2026-12-27T15:05:27.000Z",
-    "note": "85 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51074580"
+    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+    "url": "https://echo.ls/smb1-ace/",
+    "score": 10,
+    "date": "2026-12-28T00:21:13.000Z",
+    "note": "0 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51079811"
+   },
+   {
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "score": 355,
+    "date": "2026-12-27T13:29:24.000Z",
+    "note": "282 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51073598"
+   },
+   {
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "score": 12,
+    "date": "2026-12-28T00:19:36.000Z",
+    "note": "0 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51079804"
    },
    {
     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
     "url": "https://tinyapps.org/",
-    "score": 269,
+    "score": 330,
     "date": "2026-12-27T13:45:12.000Z",
-    "note": "48 yorum",
+    "note": "67 yorum",
     "discuss": "https://news.ycombinator.com/item?id=51073734"
    },
    {
-    "title": "New stool test detects 90% of colorectal cancer cases",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-    "score": 139,
-    "date": "2026-12-27T18:46:34.000Z",
-    "note": "50 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51076855"
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "score": 223,
+    "date": "2026-12-27T15:05:27.000Z",
+    "note": "104 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51074580"
+   },
+   {
+    "title": "Open Source Is Broken",
+    "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
+    "score": 19,
+    "date": "2026-12-28T00:25:12.000Z",
+    "note": "5 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51079836"
+   },
+   {
+    "title": "I want my MTV Rewind",
+    "url": "https://wantmymtv.org/",
+    "score": 4,
+    "date": "2026-12-28T00:54:50.000Z",
+    "note": "1 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51080029"
    },
    {
     "title": "Asahi Linux Progress Linux 7.4",
     "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-    "score": 403,
+    "score": 461,
     "date": "2026-12-27T10:13:54.000Z",
-    "note": "168 yorum",
+    "note": "185 yorum",
     "discuss": "https://news.ycombinator.com/item?id=51072336"
    },
    {
-    "title": "AI debt insurance cost surges to record level",
-    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-    "score": 83,
-    "date": "2026-12-27T19:28:49.000Z",
-    "note": "27 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51077249"
-   },
-   {
-    "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-    "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-    "score": 51,
-    "date": "2026-12-27T16:16:26.000Z",
-    "note": "3 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51075346"
-   },
-   {
-    "title": "Predictive store forwarding on Zen 3",
-    "url": "https://hexrat.cc/pages/blog/2026_12_23",
-    "score": 40,
-    "date": "2026-12-23T15:53:17.000Z",
-    "note": "6 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51024725"
-   },
-   {
-    "title": "I spent 4 days trying to fake a human mouse",
-    "url": "https://sylvestre.dev/blog/human-mouse-movement",
-    "score": 303,
-    "date": "2026-12-24T10:27:21.000Z",
-    "note": "82 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51035710"
-   },
-   {
-    "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-    "url": "https://github.com/LewisOrton/tailremote",
-    "score": 96,
-    "date": "2026-12-24T12:27:54.000Z",
-    "note": "33 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51036693"
-   },
-   {
-    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-    "score": 11,
-    "date": "2026-12-27T19:02:55.000Z",
-    "note": "2 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51076992"
-   },
-   {
-    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-    "score": 555,
-    "date": "2026-12-26T20:01:22.000Z",
-    "note": "45 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51065904"
-   },
-   {
-    "title": "He was one of the world’s most wanted men, so he bought a west African country",
-    "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-    "score": 254,
-    "date": "2026-12-27T10:48:46.000Z",
-    "note": "118 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51072509"
-   },
-   {
-    "title": "Dav1d 1.6.0 Concorde",
-    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-    "score": 245,
-    "date": "2026-12-27T06:48:48.000Z",
-    "note": "49 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51071146"
+    "title": "New stool test detects 90% of colorectal cancer cases",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "score": 284,
+    "date": "2026-12-27T18:46:34.000Z",
+    "note": "99 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51076855"
    },
    {
     "title": "Frequency Modulation Synthesis",
     "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
-    "score": 8,
+    "score": 39,
     "date": "2026-12-24T21:23:17.000Z",
     "note": "0 yorum",
     "discuss": "https://news.ycombinator.com/item?id=51042938"
    },
    {
-    "title": "The anime girl blocking bots from websites",
-    "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-    "score": 56,
-    "date": "2026-12-27T19:34:00.000Z",
-    "note": "70 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51077295"
+    "title": "Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay",
+    "url": "https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/",
+    "score": 25,
+    "date": "2026-12-25T20:38:25.000Z",
+    "note": "0 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51053626"
    },
    {
-    "title": "Windows 3.1 source code leaked",
-    "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-    "score": 96,
-    "date": "2026-12-27T16:58:30.000Z",
-    "note": "18 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51075782"
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "score": 53,
+    "date": "2026-12-27T19:02:55.000Z",
+    "note": "8 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51076992"
    },
    {
-    "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+    "title": "I built a camera lens that works like the human eye [video]",
     "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-    "score": 122,
+    "score": 142,
     "date": "2026-12-23T14:53:05.000Z",
-    "note": "13 yorum",
+    "note": "15 yorum",
     "discuss": "https://news.ycombinator.com/item?id=51023882"
    },
    {
-    "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-    "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-    "score": 204,
-    "date": "2026-12-27T03:47:52.000Z",
-    "note": "392 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51070087"
+    "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+    "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "score": 80,
+    "date": "2026-12-27T16:16:26.000Z",
+    "note": "10 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51075346"
    },
    {
-    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "url": "https://www.nippon.com/en/articles/-/58275",
-    "score": 465,
-    "date": "2026-12-27T09:16:39.000Z",
-    "note": "237 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51072023"
+    "title": "He was one of the world’s most wanted men, so he bought a west African country",
+    "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "score": 308,
+    "date": "2026-12-27T10:48:46.000Z",
+    "note": "161 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51072509"
    },
    {
-    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-    "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-    "score": 158,
-    "date": "2026-12-24T09:07:27.000Z",
-    "note": "78 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51035138"
+    "title": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "score": 178,
+    "date": "2026-12-27T19:28:49.000Z",
+    "note": "113 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51077249"
    },
    {
-    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "score": 159,
-    "date": "2026-12-27T15:01:07.000Z",
-    "note": "186 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51074534"
-   },
-   {
-    "title": "The Vindication of Ernst Mach?",
-    "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-    "score": 11,
-    "date": "2026-12-23T05:39:38.000Z",
-    "note": "2 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51018813"
-   },
-   {
-    "title": "Dither is a programming language for creative coding",
-    "url": "https://dither-lang.netlify.app/",
-    "score": 179,
-    "date": "2026-12-27T03:57:34.000Z",
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "score": 595,
+    "date": "2026-12-26T20:01:22.000Z",
     "note": "47 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51070142"
+    "discuss": "https://news.ycombinator.com/item?id=51065904"
    },
    {
-    "title": "How Does the P-85 EPiano2 Bark?",
-    "url": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
-    "score": 23,
-    "date": "2026-12-24T12:00:17.000Z",
-    "note": "3 yorum",
-    "discuss": "https://news.ycombinator.com/item?id=51036405"
+    "title": "Untitled Parquet Joke",
+    "url": "https://blog.leiysky.dev/untitled-parquet-joke/",
+    "score": 6,
+    "date": "2026-12-24T15:10:29.000Z",
+    "note": "1 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51038586"
+   },
+   {
+    "title": "I spent 4 days trying to fake a human mouse",
+    "url": "https://sylvestre.dev/blog/human-mouse-movement",
+    "score": 345,
+    "date": "2026-12-24T10:27:21.000Z",
+    "note": "100 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51035710"
+   },
+   {
+    "title": "Predictive store forwarding on Zen 3",
+    "url": "https://hexrat.cc/pages/blog/2026_12_23",
+    "score": 53,
+    "date": "2026-12-23T15:53:17.000Z",
+    "note": "13 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51024725"
+   },
+   {
+    "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "score": 129,
+    "date": "2026-12-24T12:27:54.000Z",
+    "note": "38 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51036693"
+   },
+   {
+    "title": "Dav1d 1.6.0 Concorde",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "score": 259,
+    "date": "2026-12-27T06:48:48.000Z",
+    "note": "53 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51071146"
+   },
+   {
+    "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+    "score": 5,
+    "date": "2026-12-27T22:55:25.000Z",
+    "note": "0 yorum",
+    "discuss": "https://news.ycombinator.com/item?id=51079145"
    }
   ],
   "DEV.to": [
@@ -271,7 +271,7 @@
    {
     "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
     "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
-    "score": 136,
+    "score": 137,
     "date": "2026-12-23T17:20:29Z",
     "note": "typescript, opensource, webdev",
     "summary": "Hoi hoi! 👋  Merry Christmas in advance! 🎄🎅  YAY!!! 😸🎉🎉🎉  is-kit has reached 300 GitHub stars!!!..."
@@ -279,7 +279,7 @@
    {
     "title": "I Built an Agentic Video Editor Without Reading the Code",
     "url": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
-    "score": 76,
+    "score": 78,
     "date": "2026-12-23T18:31:00Z",
     "note": "openclawchallenge, openclaw, openshell",
     "summary": "This is a submission for the OpenClaw Challenge: Round 2.  I built a desktop video editor and used it..."
@@ -295,7 +295,7 @@
    {
     "title": "What was your win this week!?",
     "url": "https://dev.to/devteam/what-was-your-win-this-week-550e",
-    "score": 64,
+    "score": 65,
     "date": "2026-12-25T14:00:00Z",
     "note": "weeklyretro",
     "summary": "👋👋👋👋 For some of you this is a holiday week, and for plenty of others it's a regular work week...."
@@ -303,7 +303,7 @@
    {
     "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
     "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
-    "score": 88,
+    "score": 89,
     "date": "2026-12-22T13:28:59Z",
     "note": "devchallenge, sentrychallenge, ai",
     "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail."
@@ -311,10 +311,18 @@
    {
     "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
     "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
-    "score": 76,
+    "score": 79,
     "date": "2026-12-24T00:32:37Z",
     "note": "ai, showdev, githubcopilot",
     "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs.   TL;DR: I built A Gitmas Carol..."
+   },
+   {
+    "title": "🛡️ Meet the Armoured Adventurers",
+    "url": "https://dev.to/csm-armoured-adventures/meet-the-armoured-adventurers-5a4n",
+    "score": 54,
+    "date": "2026-12-27T02:54:02Z",
+    "note": "community, showdev, beginners",
+    "summary": "First, Thank you so much!   A big thank you to everyone who joined Armoured..."
    },
    {
     "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
@@ -341,12 +349,28 @@
     "summary": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,..."
    },
    {
+    "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+    "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+    "score": 61,
+    "date": "2026-12-27T11:18:27Z",
+    "note": "community, startup, discuss",
+    "summary": "🗓️ Week of 21 to 27 December 2026 · Edition №3 · The holiday table  Hey friend, you made it. Take the..."
+   },
+   {
     "title": "Why Are We Rewriting Everything in Rust?",
     "url": "https://dev.to/necoz/why-are-we-rewriting-everything-in-rust-2g72",
     "score": 64,
     "date": "2026-12-22T06:00:00Z",
     "note": "rust, development",
     "summary": "Recently, I have noticed more discussions about companies moving parts of their applications to Rust...."
+   },
+   {
+    "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
+    "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p",
+    "score": 62,
+    "date": "2026-12-27T16:10:19Z",
+    "note": "discuss, community, watercooler",
+    "summary": "TL;DR  DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break..."
    },
    {
     "title": "The Third Cup: My Build Passed, My First Video Didn't",
@@ -373,6 +397,14 @@
     "summary": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most..."
    },
    {
+    "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+    "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+    "score": 48,
+    "date": "2026-12-27T14:09:43Z",
+    "note": "javascript, typescript, webdev",
+    "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could..."
+   },
+   {
     "title": "Replying to a comment is much harder now 😖",
     "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
     "score": 70,
@@ -397,17 +429,9 @@
     "summary": "What if you needed official permission to procrastinate?  What if eating snacks outside scheduled..."
    },
    {
-    "title": "🛡️ Meet the Armoured Adventurers",
-    "url": "https://dev.to/csm-armoured-adventures/meet-the-armoured-adventurers-5a4n",
-    "score": 49,
-    "date": "2026-12-27T02:54:02Z",
-    "note": "community, showdev, beginners",
-    "summary": "First, Thank you so much!   A big thank you to everyone who joined Armoured..."
-   },
-   {
     "title": "React ref is null but the element is in the DOM?",
     "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
-    "score": 65,
+    "score": 66,
     "date": "2026-12-23T14:36:36Z",
     "note": "react, javascript, webdev",
     "summary": "I put an &lt;input&gt; inside &lt;Activity mode=\"hidden\"&gt; and opened DevTools. The input was right..."
@@ -451,37 +475,13 @@
     "date": "2026-12-22T12:51:15Z",
     "note": "career, productivity, discuss",
     "summary": "Most developers can explain their code perfectly well to the person sitting next to them. Put the..."
-   },
-   {
-    "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
-    "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
-    "score": 50,
-    "date": "2026-12-27T12:20:18Z",
-    "note": "ai, tutorial, discuss",
-    "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it..."
-   },
-   {
-    "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-    "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
-    "score": 42,
-    "date": "2026-12-27T14:09:43Z",
-    "note": "javascript, typescript, webdev",
-    "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could..."
-   },
-   {
-    "title": "i Was Learning Programming Wrong for 4 Years",
-    "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
-    "score": 29,
-    "date": "2026-12-25T13:44:20Z",
-    "note": "productivity, programming, network",
-    "summary": "A few days back, while learning networking, I had a very basic doubt.  If DNS already gave me the IP..."
    }
   ],
   "Lobsters": [
    {
     "title": "\"Goodbye, World!\" A funeral for coding",
     "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
-    "score": 41,
+    "score": 43,
     "date": "2026-12-27T07:49:48.789-06:00",
     "note": "programming",
     "discuss": "https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding"
@@ -489,7 +489,7 @@
    {
     "title": "Asahi Linux Progress Report: Linux 7.4",
     "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-    "score": 66,
+    "score": 84,
     "date": "2026-12-27T03:33:17.051-06:00",
     "note": "linux, mac",
     "discuss": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4"
@@ -497,7 +497,7 @@
    {
     "title": "Windows 3.1 source code leaked",
     "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-    "score": 23,
+    "score": 30,
     "date": "2026-12-27T10:16:47.637-06:00",
     "note": "historical, retrocomputing, windows",
     "discuss": "https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked"
@@ -505,15 +505,31 @@
    {
     "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
     "url": "https://chunkofcoal.com/posts/gpu-json/",
-    "score": 11,
+    "score": 16,
     "date": "2026-12-27T10:49:14.828-06:00",
     "note": "graphics, rust",
     "discuss": "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on"
    },
    {
+    "title": "Dither Programming Language",
+    "url": "https://dither-lang.netlify.app/",
+    "score": 14,
+    "date": "2026-12-27T15:14:02.320-06:00",
+    "note": "art, plt",
+    "discuss": "https://lobste.rs/s/8skmvv/dither_programming_language"
+   },
+   {
+    "title": "ARMing Java: digging into an obscure hardware JVM",
+    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "score": 18,
+    "date": "2026-12-27T12:09:04.835-06:00",
+    "note": "hardware, java",
+    "discuss": "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure"
+   },
+   {
     "title": "conflagrate.software",
     "url": "https://conflagrate.software",
-    "score": 21,
+    "score": 25,
     "date": "2026-12-27T04:43:16.492-06:00",
     "note": "culture",
     "discuss": "https://lobste.rs/s/v3eafa/conflagrate_software"
@@ -521,7 +537,7 @@
    {
     "title": "New Collision Attacks on SHA-512",
     "url": "https://eprint.iacr.org/2026/3595",
-    "score": 16,
+    "score": 19,
     "date": "2026-12-27T07:50:58.213-06:00",
     "note": "cryptography",
     "discuss": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512"
@@ -529,7 +545,7 @@
    {
     "title": "40C3: Model Citizens Streaming",
     "url": "https://streaming.media.ccc.de/40c3",
-    "score": 19,
+    "score": 21,
     "date": "2026-12-27T06:36:57.472-06:00",
     "note": "event, video",
     "discuss": "https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming"
@@ -537,42 +553,50 @@
    {
     "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
     "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-    "score": 116,
+    "score": 123,
     "date": "2026-12-26T13:56:57.124-06:00",
     "note": "art",
     "discuss": "https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non"
    },
    {
-    "title": "ARMing Java: digging into an obscure hardware JVM",
-    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-    "score": 7,
-    "date": "2026-12-27T12:09:04.835-06:00",
-    "note": "hardware, java",
-    "discuss": "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure"
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "score": 11,
+    "date": "2026-12-27T12:10:59.371-06:00",
+    "note": "historical, law",
+    "discuss": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4"
    },
    {
     "title": "Spooky False Sharing at a Distance",
     "url": "https://orlp.net/blog/spooky-false-sharing/",
-    "score": 6,
+    "score": 8,
     "date": "2026-12-27T11:05:54.825-06:00",
     "note": "mac, performance",
     "discuss": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance"
    },
    {
-    "title": "Dither Programming Language",
-    "url": "https://dither-lang.netlify.app/",
-    "score": 2,
-    "date": "2026-12-27T15:14:02.320-06:00",
-    "note": "art, plt",
-    "discuss": "https://lobste.rs/s/8skmvv/dither_programming_language"
+    "title": "News/Merry Christmas 2026! NEVER SEEN",
+    "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+    "score": 29,
+    "date": "2026-12-26T19:05:41.078-06:00",
+    "note": "games, retrocomputing",
+    "discuss": "https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen"
    },
    {
     "title": "Publishing Git repos with a static site generator",
     "url": "https://alexwlchan.net/2026/static-git/",
-    "score": 73,
+    "score": 74,
     "date": "2026-12-26T07:41:39.316-06:00",
     "note": "vcs",
     "discuss": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site"
+   },
+   {
+    "title": "Glibc cbrt is not monotonic",
+    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "score": 49,
+    "date": "2026-12-26T09:02:29.873-06:00",
+    "note": "linux, math",
+    "discuss": "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"
    },
    {
     "title": "Adventures in hipsterland: trying out JJ",
@@ -583,60 +607,36 @@
     "discuss": "https://lobste.rs/s/jtabwc/adventures_hipsterland_trying_out_jj"
    },
    {
-    "title": "News/Merry Christmas 2026! NEVER SEEN",
-    "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
-    "score": 26,
-    "date": "2026-12-26T19:05:41.078-06:00",
-    "note": "games, retrocomputing",
-    "discuss": "https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen"
-   },
-   {
-    "title": "Glibc cbrt is not monotonic",
-    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-    "score": 46,
-    "date": "2026-12-26T09:02:29.873-06:00",
-    "note": "linux, math",
-    "discuss": "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"
-   },
-   {
     "title": "Moonotype, a font that runs Lua",
     "url": "https://moonotype.jross.dev/",
-    "score": 56,
+    "score": 60,
     "date": "2026-12-26T09:50:37.612-06:00",
     "note": "lua",
     "discuss": "https://lobste.rs/s/ggkpun/moonotype_font_runs_lua"
    },
    {
-    "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
-    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-    "score": 25,
-    "date": "2026-12-26T10:40:00.695-06:00",
-    "note": "networking",
-    "discuss": "https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case"
+    "title": "Vistara: Making CXL Real",
+    "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
+    "score": 2,
+    "date": "2026-12-27T15:23:09.106-06:00",
+    "note": "hardware, pdf",
+    "discuss": "https://lobste.rs/s/5zcxj3/vistara_making_cxl_real"
    },
    {
     "title": "Rust’s LLM policy doesn’t work",
     "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-    "score": 29,
+    "score": 36,
     "date": "2026-12-27T02:19:01.995-06:00",
     "note": "culture, practices, rant, rust",
     "discuss": "https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work"
    },
    {
-    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-    "score": 2,
-    "date": "2026-12-27T12:10:59.371-06:00",
-    "note": "historical, law",
-    "discuss": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4"
-   },
-   {
-    "title": "Vistara: Making CXL Real",
-    "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
-    "score": 1,
-    "date": "2026-12-27T15:23:09.106-06:00",
-    "note": "hardware, pdf",
-    "discuss": "https://lobste.rs/s/5zcxj3/vistara_making_cxl_real"
+    "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "score": 27,
+    "date": "2026-12-26T10:40:00.695-06:00",
+    "note": "networking",
+    "discuss": "https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case"
    },
    {
     "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
@@ -649,15 +649,23 @@
    {
     "title": "[sic] is by humans, for humans and about humans - statement of purpose",
     "url": "https://sic.pm/about/purpose/",
-    "score": 22,
+    "score": 23,
     "date": "2026-12-26T19:47:06.963-06:00",
     "note": "culture",
     "discuss": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans"
    },
    {
+    "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
+    "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
+    "score": 2,
+    "date": "2026-12-27T03:41:57.807-06:00",
+    "note": "databases",
+    "discuss": "https://lobste.rs/s/sis64k/self_study_cmu_intro_database_systems"
+   },
+   {
     "title": "A protocol for malleable software",
     "url": "https://stevekrouse.com/fabric",
-    "score": 12,
+    "score": 13,
     "date": "2026-12-26T13:28:34.176-06:00",
     "note": "programming",
     "discuss": "https://lobste.rs/s/qfjprq/protocol_for_malleable_software"
@@ -669,21 +677,13 @@
     "date": "2026-12-26T04:22:50.246-06:00",
     "note": "web",
     "discuss": "https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly"
-   },
-   {
-    "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
-    "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
-    "score": 1,
-    "date": "2026-12-27T03:41:57.807-06:00",
-    "note": "databases",
-    "discuss": "https://lobste.rs/s/sis64k/self_study_cmu_intro_database_systems"
    }
   ],
   "GitHub": [
    {
     "title": "fursonek/smooth",
     "url": "https://github.com/fursonek/smooth",
-    "score": 8536,
+    "score": 8857,
     "date": "2026-12-24T22:29:12Z",
     "note": "Rust",
     "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
@@ -691,23 +691,15 @@
    {
     "title": "yetone/alma",
     "url": "https://github.com/yetone/alma",
-    "score": 6818,
+    "score": 6972,
     "date": "2026-12-24T12:09:19Z",
     "note": "Go",
     "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
    },
    {
-    "title": "21ar/open-ui",
-    "url": "https://github.com/21ar/open-ui",
-    "score": 5426,
-    "date": "2026-12-21T06:15:06Z",
-    "note": "Python",
-    "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
-   },
-   {
     "title": "anomalyco/bloodshot",
     "url": "https://github.com/anomalyco/bloodshot",
-    "score": 4424,
+    "score": 4649,
     "date": "2026-12-25T22:13:37Z",
     "note": "C",
     "summary": "A code-first film studio written in Blood"
@@ -715,7 +707,7 @@
    {
     "title": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "score": 3193,
+    "score": 3337,
     "date": "2026-12-25T22:36:33Z",
     "note": "JavaScript",
     "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
@@ -723,7 +715,7 @@
    {
     "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
     "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-    "score": 2913,
+    "score": 2987,
     "date": "2026-12-24T08:52:02Z",
     "note": "",
     "summary": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com"
@@ -731,7 +723,7 @@
    {
     "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
     "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-    "score": 2564,
+    "score": 2615,
     "date": "2026-12-26T18:25:56Z",
     "note": "",
     "summary": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/"
@@ -739,58 +731,50 @@
    {
     "title": "jualatikah/rob",
     "url": "https://github.com/jualatikah/rob",
-    "score": 2385,
+    "score": 2477,
     "date": "2026-12-23T14:07:35Z",
     "note": "CSS",
     "summary": null
    },
    {
-    "title": "ThornMinister31/Lossless-Scaling-Desktop",
-    "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-    "score": 1640,
-    "date": "2026-12-26T08:38:17Z",
-    "note": "HTML",
-    "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
-   },
-   {
-    "title": "vunokfertoas/codex-jailbreak",
-    "url": "https://github.com/vunokfertoas/codex-jailbreak",
-    "score": 1616,
-    "date": "2026-12-21T22:18:06Z",
-    "note": "Python",
-    "summary": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
-   },
-   {
-    "title": "pingdotgg/t3os",
-    "url": "https://github.com/pingdotgg/t3os",
-    "score": 1602,
-    "date": "2026-12-21T09:14:37Z",
-    "note": "Python",
-    "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
-   },
-   {
     "title": "rysana-os/ftlc",
     "url": "https://github.com/rysana-os/ftlc",
-    "score": 1585,
+    "score": 1654,
     "date": "2026-12-25T16:00:50Z",
     "note": "C++",
     "summary": "FTLC is a C and C++ compiler"
    },
    {
+    "title": "ThornMinister31/Lossless-Scaling-Desktop",
+    "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+    "score": 1643,
+    "date": "2026-12-26T08:38:17Z",
+    "note": "HTML",
+    "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+   },
+   {
     "title": "cihataykas/talktofit-3d-exercises",
     "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-    "score": 1278,
+    "score": 1327,
     "date": "2026-12-23T12:08:43Z",
     "note": "Python",
     "summary": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android."
    },
    {
-    "title": "whstudio123/ChipCell",
-    "url": "https://github.com/whstudio123/ChipCell",
-    "score": 1276,
-    "date": "2026-12-21T10:00:52Z",
-    "note": "C",
-    "summary": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab."
+    "title": "everettjf/PocketNT",
+    "url": "https://github.com/everettjf/PocketNT",
+    "score": 1307,
+    "date": "2026-12-26T01:02:34Z",
+    "note": "C++",
+    "summary": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT."
+   },
+   {
+    "title": "khang99kl/ai-pentest",
+    "url": "https://github.com/khang99kl/ai-pentest",
+    "score": 1246,
+    "date": "2026-12-22T00:14:01Z",
+    "note": "Python",
+    "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。"
    },
    {
     "title": "adaptyteam/paywall-expert",
@@ -801,25 +785,9 @@
     "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
    },
    {
-    "title": "everettjf/PocketNT",
-    "url": "https://github.com/everettjf/PocketNT",
-    "score": 1233,
-    "date": "2026-12-26T01:02:34Z",
-    "note": "C++",
-    "summary": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT."
-   },
-   {
-    "title": "khang99kl/ai-pentest",
-    "url": "https://github.com/khang99kl/ai-pentest",
-    "score": 1197,
-    "date": "2026-12-22T00:14:01Z",
-    "note": "Python",
-    "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。"
-   },
-   {
     "title": "brocketdesign/cat-cursor",
     "url": "https://github.com/brocketdesign/cat-cursor",
-    "score": 1106,
+    "score": 1144,
     "date": "2026-12-25T02:53:11Z",
     "note": "Swift",
     "summary": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
@@ -827,7 +795,7 @@
    {
     "title": "Symbolia-Assurance/hybrid-cls-v2",
     "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-    "score": 1071,
+    "score": 1085,
     "date": "2026-12-25T01:54:16Z",
     "note": "Python",
     "summary": "Efficient KV-Cache & Fast-Weight Prefill for coding and language"
@@ -835,31 +803,31 @@
    {
     "title": "canaone-ca/canada-one",
     "url": "https://github.com/canaone-ca/canada-one",
-    "score": 1012,
+    "score": 1078,
     "date": "2026-12-24T10:10:00Z",
     "note": "JavaScript",
     "summary": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services."
    },
    {
+    "title": "LiteLoaderCC/LiteloaderCC",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "score": 1039,
+    "date": "2026-12-23T04:35:10Z",
+    "note": "JavaScript",
+    "summary": "Fuck Claude! (╬▔皿▔)╯"
+   },
+   {
     "title": "imetn/homelab-os",
     "url": "https://github.com/imetn/homelab-os",
-    "score": 995,
+    "score": 1012,
     "date": "2026-12-23T07:48:23Z",
     "note": "Go",
     "summary": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
    },
    {
-    "title": "taehnkim/webxtract",
-    "url": "https://github.com/taehnkim/webxtract",
-    "score": 971,
-    "date": "2026-12-21T00:55:36Z",
-    "note": "JavaScript",
-    "summary": "99KB ML model for extracting fields from HTML"
-   },
-   {
     "title": "Revealer-team/Terminus",
     "url": "https://github.com/Revealer-team/Terminus",
-    "score": 961,
+    "score": 976,
     "date": "2026-12-25T23:54:20Z",
     "note": "Objective-C",
     "summary": null
@@ -867,18 +835,50 @@
    {
     "title": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "score": 945,
+    "score": 962,
     "date": "2026-12-22T23:17:36Z",
     "note": "Rust",
     "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM"
    },
    {
-    "title": "LiteLoaderCC/LiteloaderCC",
-    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-    "score": 878,
-    "date": "2026-12-23T04:35:10Z",
-    "note": "JavaScript",
-    "summary": "Fuck Claude! (╬▔皿▔)╯"
+    "title": "ConnorAILaurent/PawMuse",
+    "url": "https://github.com/ConnorAILaurent/PawMuse",
+    "score": 803,
+    "date": "2026-12-22T08:07:57Z",
+    "note": "",
+    "summary": "🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与信使递信 × 原生神经人声 & 灵笺轻记 × 4 席真 3D 同居小屋（macOS / Windows / Web · 0 字节本地隐私）"
+   },
+   {
+    "title": "gwevans/skills",
+    "url": "https://github.com/gwevans/skills",
+    "score": 790,
+    "date": "2026-12-22T23:08:52Z",
+    "note": "",
+    "summary": "Skills for coding agents"
+   },
+   {
+    "title": "geliatikah/solara",
+    "url": "https://github.com/geliatikah/solara",
+    "score": 733,
+    "date": "2026-12-23T18:23:32Z",
+    "note": "CSS",
+    "summary": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms."
+   },
+   {
+    "title": "context-dot-dev/slopsans",
+    "url": "https://github.com/context-dot-dev/slopsans",
+    "score": 718,
+    "date": "2026-12-22T22:20:32Z",
+    "note": "Python",
+    "summary": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser."
+   },
+   {
+    "title": "zeeekh35k/deepseek-pojia",
+    "url": "https://github.com/zeeekh35k/deepseek-pojia",
+    "score": 711,
+    "date": "2026-12-23T22:15:33Z",
+    "note": "Python",
+    "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"
    }
   ],
   "Hugging Face": [
@@ -1011,7 +1011,7 @@
    {
     "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
     "url": "https://huggingface.co/papers/2612.41291",
-    "score": 229,
+    "score": 230,
     "date": "2026-12-24T00:00:00.000Z",
     "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the"
    },
